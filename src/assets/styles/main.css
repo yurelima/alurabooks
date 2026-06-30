@@ -1,9 +1,9 @@
-@import url("/src/assets/styles/header.css");
-@import url("/src/assets/styles/banner.css");
-@import url("/src/assets/styles/carrosel.css");
-@import url("/src/assets/styles/topicos.css");
-@import url("/src/assets/styles/contato.css");
-@import url("/src/assets/styles/footer.css");
+@import url("./src/assets/styles/header.css");
+@import url("./src/assets/styles/banner.css");
+@import url("./src/assets/styles/carrosel.css");
+@import url("./src/assets/styles/topicos.css");
+@import url("./src/assets/styles/contato.css");
+@import url("./src/assets/styles/footer.css");
 :root{
     --cor-background: #EBECEE;
     --branco: #FFFFFF;
