@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AluraBooks</title>
+    <link rel="stylesheet" href="/src/assets/styles/reset.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="/src/assets/styles/main.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <input type="checkbox" id="menu" class="container-menubutton">
+            <label for="menu" class="container_label">
+                <span class="header_menu-burger container_img"></span>
+            </label>
+            <ul class="lista-menu">
+                <li class="lista-menu_titulo">Categorias</li>
+                <li class="lista-menu_item">
+                    <a href="#" class="lista-menu_link">Programação</a>
+                </li>
+                <li class="lista-menu_item">
+                    <a href="#" class="lista-menu_link">Front-End</a>
+                </li>
+                <li class="lista-menu_item">
+                    <a href="#" class="lista-menu_link">Infraestrutura</a>
+                </li>
+                <li class="lista-menu_item">
+                    <a href="#" class="lista-menu_link">Business</a>
+                </li>
+                <li class="lista-menu_item">
+                    <a href="#" class="lista-menu_link">Design & UX</a>
+                </li>
+                
+            </ul>
+            <img src="src/assets/icons/Logo.svg" alt="Logo da Alurabooks" class="container_img">
+            <h1 class="container_titulo"><b class="container_titulo-bold">Alura</b>Books</h1>
+        </div>
+
+        <ul class="header_options">
+            <input type="checkbox" id="options-menu" class="options-button">
+            <label for="options-menu" class="options-label">
+                <li class="options-item">Categorias</li>
+            </label>
+                <ul class="lista-menu">
+                    <li class="lista-menu_item">
+                        <a href="#" class="lista-menu_link">Programação</a>
+                    </li>
+                    <li class="lista-menu_item">
+                        <a href="#" class="lista-menu_link">Front-End</a>
+                    </li>
+                    <li class="lista-menu_item">
+                        <a href="#" class="lista-menu_link">Infraestrutura</a>
+                    </li>
+                    <li class="lista-menu_item">
+                        <a href="#" class="lista-menu_link">Business</a>
+                    </li>
+                    <li class="lista-menu_item">
+                        <a href="#" class="lista-menu_link">Design & UX</a>
+                    </li>
+                
+                </ul>
+
+
+            <li class="options-item"><a href="#" class="option_link">Favoritos</a></li>
+            <li class="options-item"><a href="#" class="option_link">Minha estante</a></li>
+        </ul>
+
+        <div class="container">
+        <a href="#">
+            <img src="src/assets/icons/Favoritos.svg" alt="Meus favoritos" class="container_img container_img-transparent">
+        
+        </a>
+        <a href="#" class="container_link">
+            <img src="src/assets/icons/Compras.svg" alt="Carrinhos de compras"class="container_img">
+            <p class="container_p">Minha sacola</p>
+        </a>
+        <a href="#" class="container_link">
+            <img src="src/assets/icons/Usuario.svg" alt="Meu perfil"class="container_img">
+            <p class="container_p">Meu Perfil</p>
+        </a>
+        </div>
+
+    </header>
+    
+    <section class="banner">
+        <h2 class="banner_titulo">Já sabe por onde começar?</h2>
+        <p class="banner_texto">Encontre em nossa estante o que precisa para seu desenvolvimento!</p>
+        <input type="search" class="banner_search" placeholder="Qual será sua próxima leitura?">
+    </section>
+    
+    <section class="carrosel">
+        <h2 class="carrosel_titulo">Novos Lançamentos</h2>
+        <!-- Slider main container -->
+         <div class="carrosel_container">
+        <div class="swiper">
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide"><img src="public/images/ApacheKafka.svg" alt="Livro sobre apache kafka e spring boot da alura books"></div>
+                <div class="swiper-slide"><img src="public/images/Liderança.svg" alt="Livro sobre liderança em design da alura books"></div>
+                <div class="swiper-slide"><img src="public/images/Javascript.svg" alt="Livro sobre javascript assertivo da alura books"></div>
+                <div class="swiper-slide"><img src="public/images/Guia Front-end.svg" alt="Livro de Guia sobre front end"></div>
+                <div class="swiper-slide"><img src="public/images/Portugol.svg" alt="Livro sobre Portugol"></div>
+                <div class="swiper-slide"><img src="public/images/Acessibilidade.svg" alt="Livro sobre Acessibilidade"></div>
+                ...
+            </div>
+            
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+
+        </div>
+        
+            <div class="card">
+                <!-- 1º linha-->
+                <div class="card_descricao">
+                    <!-- 1º coluna-->
+                     <div class="descricao">
+                        <h3 class="descricao_titulo">Talvez você também se interesse por...</h3>
+                        <h2 class="descricao_titulo-livro">Angular 11 e Firebase</h2>
+                        <p class="descricao_texto">Construindo uma aplicação integrada com a plataforma do Google.</p>                   
+                    </div>
+                
+                 <!-- 2º coluna-->
+                    <img src="public/images/Angular.svg" class="descricao_img-card">
+                 </div>
+                 <!-- 2º linha-->
+                  <div class="card_buttons">
+                    <!-- 1º coluna-->
+                     <ul class="c-buttons">
+                        <li class="c-buttons_item"><img src="src/assets/icons/Favoritos.svg" alt="Favoritar livro"></li>
+                        <li class="c-buttons_item"><img src="src/assets/icons/Compras.svg" alt="Adicionar no carrinho de compras"></li>
+                     </ul>
+                     <!-- 2º coluna-->
+                     <a href="#" class="button_ancora">Saiba mais</a>
+                  </div>
+            </div>
+        </div>
+        
+    </section>
+   
+<section class="carrosel">
+        <h2 class="carrosel_titulo">Mais Vendidos</h2>
+        <!-- Slider main container -->
+         <div class="carrosel_container">
+        <div class="swiper">
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide"><img src="public/images/Liderança.svg" alt="Livro sobre liderança em design da alura books"></div>
+                <div class="swiper-slide"><img src="public/images/ApacheKafka.svg" alt="Livro sobre apache kafka e spring boot da alura books"></div>
+                <div class="swiper-slide"><img src="public/images/Guia Front-end.svg" alt="Livro de Guia sobre front end"></div>
+                <div class="swiper-slide"><img src="public/images/Portugol.svg" alt="Livro sobre Portugol"></div>
+                <div class="swiper-slide"><img src="public/images/Javascript.svg" alt="Livro sobre javascript assertivo da alura books"></div>
+                <div class="swiper-slide"><img src="public/images/Acessibilidade.svg" alt="Livro sobre Acessibilidade"></div>
+                ...
+            </div>
+            
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+
+        </div>
+        
+            <div class="card">
+                <!-- 1º linha-->
+                <div class="card_descricao">
+                    <!-- 1º coluna-->
+                     <div class="descricao">
+                        <img src="src/assets/icons/Estrelinhas.svg" alt="5 estrelas de avaliação">
+                        <h3 class="descricao_titulo">Autora do Mês</h3>
+                        <h2 class="descricao_titulo-livro">Juliana Agarikov</h2>
+                        <p class="descricao_texto">Analista de sistemas e escritora, Juliana é especialista em Front-End.</p>                   
+                    </div>
+                
+                 <!-- 2º coluna-->
+                    <img src="public/images/Escritora.svg" class="descricao_img-card">
+                 </div>
+                 <!-- 2º linha-->
+                  <div class="card_buttons">
+                     <ul class="c-buttons">
+                        <li class="c-buttons_item"><img src="src/assets/icons/Favoritos.svg" alt="Favoritar livro"></li>
+                        <li class="c-buttons_item"><img src="src/assets/icons/Compras.svg" alt="Adicionar no carrinho de compras"></li>
+                     </ul>
+                     <!-- 2º coluna-->
+                     <a href="#" class="button_ancora">Saiba mais</a>
+                  </div>
+            
+        
+        </div>
+    </section>
+
+    <section class="topicos">
+        <h2 class="topico_titulo">Tópicos visitados recentemente</h2>
+        <ul class="topico_lista">
+            <li class="topico_item-li">
+                <a href="#" class="topico_link">Android</a>
+            </li>
+             <li class="topico_item-li">
+                <a href="#" class="topico_link">Marketing Digital</a>
+            </li>
+             <li class="topico_item-li">
+                <a href="#" class="topico_link">Agile</a>
+            </li>
+             <li class="topico_item-li">
+                <a href="#" class="topico_link">Startups</a>
+            </li>
+             <li class="topico_item-li">
+                <a href="#" class="topico_link">HTML & CSS</a>
+            </li>
+             <li class="topico_item-li">
+                <a href="#" class="topico_link">Python</a>
+            </li>
+             <li class="topico_item-li">
+                <a href="#" class="topico_link">OO</a>
+            </li>
+             <li class="topico_item-li">
+                <a href="#" class="topico_link">Java</a>
+            </li>
+            
+        </ul>
+    </section>
+
+    <section class="contato">
+        <div class="contato_desc">
+        <h2 class="contato_titulo">Fique por dentro das novidades!</h2>
+        <p class="contato_p">Atualizações de e-books, novos livros, promoções e outros.</p>
+        </div>
+        <input type="email" class="contato-email" placeholder="Cadastre seu e-mail">
+    </section>
+
+<hr/>
+
+    <footer class="footer">
+    
+        <h2 class="footer_titulo">Yure Lima</h2>
+        <ul class="footer_lista">
+            <li class="footer_lista-titulo">Educação</li>
+            <li class="footer_lista-item">
+                <img src="src/assets/icons/Caelum.svg" alt="Logo da Caelum">
+                <a href="#" class="footer_lista-link">Casa do Código</a>
+            </li>
+             <li class="footer_lista-item">
+                <img src="src/assets/icons/CasaDoCodigo.svg" alt="Logo da casa do código">
+                <a href="#" class="footer_lista-link">Caelum</a>
+            </li>
+        </ul>
+        <ul class="footer_lista">
+            <li class="footer_lista-titulo">Educação Online</li>
+             <li class="footer_lista-item">
+                <img src="src/assets/icons/Alura.svg" alt="Logo da alura">
+                <a href="#" class="footer_lista-link">Alura</a>
+            </li>
+              <li class="footer_lista-item">
+                <img src="src/assets/icons/AluraEmpresas.svg" alt="Logo da alura para empresas">
+                <a href="#" class="footer_lista-link">Alura Para Empresas</a>
+            </li>
+             <li class="footer_lista-item">
+                <img src="src/assets/icons/AluraLATAM.svg" alt="Logo da alura latam">
+                <a href="#" class="footer_lista-link">Alura LATAM</a>
+            </li>
+            <li class="footer_lista-item">
+                <img src="src/assets/icons/AluraStart.svg" alt="Logo da alura start">
+                <a href="#" class="footer_lista-link">Alura Start</a>
+            </li>
+            <li class="footer_lista-item">
+                <img src="src/assets/icons/MusicDot.svg" alt="Logo da MusicDot">
+                <a href="#" class="footer_lista-link">MusicDot</a>
+            </li>
+             <li class="footer_lista-item">
+                <img src="src/assets/icons/AluraLingua.svg" alt="Logo da Alura língua">
+                <a href="#" class="footer_lista-link">Alura Língua</a>
+            </li>
+                        <li class="footer_lista-item">
+                <img src="src/assets/icons/PM3.svg" alt="Logo da PM3">
+                <a href="#" class="footer_lista-link">PM3</a>
+            </li>
+        </ul>
+        <ul class="footer_lista">
+            <li class="footer_lista-titulo">Comunidade</li>
+             <li class="footer_lista-item">
+                <img src="src/assets/icons/HipstersTech.svg" alt="Logo da HipstersTech">
+                <a href="#" class="footer_lista-link">Hipsters ponto Tech</a>
+            </li>
+            <li class="footer_lista-item">
+                <img src="src/assets/icons/ScubaDev.svg" alt="Logo da Scuba Dev">
+                <a href="#" class="footer_lista-link">Scuba Dev</a>
+            </li>
+                        <li class="footer_lista-item">
+                <img src="src/assets/icons/LayersTech.svg" alt="Logo da Layers ponto  Tech">
+                <a href="#" class="footer_lista-link">Layers ponto Tech</a>
+            </li>
+                        <li class="footer_lista-item">
+                <img src="src/assets/icons/LikeABoss.svg" alt="Logo da LikeABoss">
+                <a href="#" class="footer_lista-link">LikeABoss</a>
+            </li>
+                        <li class="footer_lista-item">
+                <img src="src/assets/icons/CarreiraSemFronteira.svg" alt="Logo da Carreira Sem Fronteira">
+                <a href="#" class="footer_lista-link">Carreira Sem Fronteira</a>
+            </li>
+                        <li class="footer_lista-item">
+                <img src="src/assets/icons/HipstersJobs.svg" alt="Logo da Hipsters Jobs">
+                <a href="#" class="footer_lista-link">Hipsters ponto Jobs</a>
+            </li>
+                        <li class="footer_lista-item">
+                <img src="src/assets/icons/GUJ.svg" alt="Logo da GUJ">
+                <a href="#" class="footer_lista-link">GUJ</a>
+            </li>
+        </ul>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper', {
+            spaceBetween: 10,
+            slidesPerView: 3,
+              pagination: {
+                    el: '.swiper-pagination',
+                    type: 'bullets',
+                },
+            });
+    </script>
+</body>
+
+</html>
