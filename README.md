@@ -2,7 +2,7 @@
 <p align="center">Um site para divulgação da Alura Book, uma plataforma de e-books com os conteúdos educacionais da Alura.</p>
 
 ## Screenshots
-![Screenshot da tela inicial do Alura Plus]()
+![Screenshot da tela inicial do Alura Plus](https://i.imgur.com/z7czvTO.png)
 
 <p align=center;>
 <img alt="Static Badge" src="https://img.shields.io/badge/html-white?style=for-the-badge&logo=html5"> <img alt="Static Badge" src="https://img.shields.io/badge/css-blue?style=for-the-badge&logo=css">
