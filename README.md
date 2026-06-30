@@ -4,16 +4,12 @@
 ## Screenshots
 ![Screenshot da tela inicial do Alura Plus](https://i.imgur.com/z7czvTO.png)
 
+## Tecnologias
 <p align=center;>
 <img alt="Static Badge" src="https://img.shields.io/badge/html-white?style=for-the-badge&logo=html5"> <img alt="Static Badge" src="https://img.shields.io/badge/css-blue?style=for-the-badge&logo=css">
 
 ## Acesso ao projeto 🔗
-[<br><sub>Clique aqui</sub>](https://yurelima.github.io/aluraplus/)
-
-  
-## Tecnologias
-* HTML
-* CSS
+[<br><sub>Clique aqui</sub>](https://yurelima.github.io/alurabooks/)
 
 # Autor
 [<img src="https://avatars.githubusercontent.com/u/292975588?v=4" width=115><br><sub>Yure Lima</sub>](https://github.com/yurelima) 
