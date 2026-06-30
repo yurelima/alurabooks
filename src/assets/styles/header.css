@@ -85,7 +85,7 @@
         padding: 0 1em;
         text-transform: uppercase;
     }
-    .options_link{
+    .option_link{
         text-decoration: none;
         color: var(--preto);
     }
